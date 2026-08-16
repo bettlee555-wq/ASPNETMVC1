@@ -1,0 +1,80 @@
+﻿@model ASPNETMVC.Models.SI
+
+@{
+    ViewData["Title"] = "Simple Interest Calculator";
+}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <div class="card shadow">
+
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0">Simple Interest Calculator</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form asp-action="Index" method="post">
+
+                        <div class="mb-3">
+                            <label asp-for="_p" class="form-label">
+                                Principal Amount
+                            </label>
+
+                            <input asp-for="_p" class="form-control" />
+
+                            <span asp-validation-for="_p"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="_r" class="form-label">
+                                Rate (%)
+                            </label>
+
+                            <input asp-for="_r" class="form-control" />
+
+                            <span asp-validation-for="_r"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="_t" class="form-label">
+                                Time (Years)
+                            </label>
+
+                            <input asp-for="_t" class="form-control" />
+
+                            <span asp-validation-for="_t"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Calculate
+                        </button>
+
+                    </form>
+                    <p>
+                    @ViewBag.result
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

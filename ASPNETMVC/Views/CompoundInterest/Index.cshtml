@@ -1,0 +1,120 @@
+﻿@model ASPNETMVC.Models.CompoundInterest
+
+@{
+    ViewData["Title"] = "Compound Interest Calculator";
+}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <div class="card shadow">
+
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0">Compound Interest Calculator</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form asp-action="Index" method="post">
+
+                        <div class="mb-3">
+                            <label asp-for="Principal" class="form-label">
+                                Principal Amount
+                            </label>
+
+                            <input asp-for="Principal"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Rate" class="form-label">
+                                Rate (%)
+                            </label>
+
+                            <input asp-for="Rate"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Time" class="form-label">
+                                Time (Years)
+                            </label>
+
+                            <input asp-for="Time"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Frequency" class="form-label">
+                                Compounding Frequency
+                            </label>
+
+                            <select asp-for="Frequency" class="form-select">
+
+                                <option value="1">
+                                    Annually
+                                </option>
+
+                                <option value="2">
+                                    Half-Yearly
+                                </option>
+
+                                <option value="4">
+                                    Quarterly
+                                </option>
+
+                                <option value="12">
+                                    Monthly
+                                </option>
+
+                                <option value="365">
+                                    Daily
+                                </option>
+
+                            </select>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Calculate
+                        </button>
+
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+                            Calculate
+                        </button>
+
+                        @if (ViewBag.Amount != null)
+                        {
+                            <div class="alert alert-success mt-4">
+
+                                <h4>Result</h4>
+
+                                <p>
+                                    Final Amount:
+                                    <strong>₹@ViewBag.Amount.ToString("N2")</strong>
+                                </p>
+
+                                <p>
+                                    Compound Interest:
+                                    <strong>₹@ViewBag.CompoundInterest.ToString("N2")</strong>
+                                </p>
+
+                            </div>
+                        }
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

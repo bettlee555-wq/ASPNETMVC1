@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+
+	
+    <link href="~/bootstrap/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+            * {
+                margin: 0px;
+            }
+
+            html, body {
+                height: 100%;
+            }
+
+            body {
+                display: flex;
+                flex-direction: column;
+            }
+
+            header .row {
+                align-items: center;
+            }
+
+            header .nav {
+                justify-content: flex-end;
+            }
+
+            header {
+                padding: 15px 0px;
+            }
+
+            footer .row {
+                align-items: flex-start;
+            }
+
+            .middle {
+                flex: 1;
+            }
+
+    </style>
+
+</head>
+<body>
+    <header class="container-fluid" style="background-color:#1F4E78;">
+        <div class="row">
+            <div class="col-sm-4">
+
+                <img src="~/images/lo.jpg" alt="Logo" height="60" />
+
+				    
+                <div class="col-sm-8">
+                    <ul class="nav justify-content-end">
+                        <li class="nav-item">
+                            <a href="/Guest/Home" class="nav-link">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="/Guest/Contact" class="nav-link">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="/Guest/About" class="nav-link">About</a>
+                        </li>
+
+                    </ul>
+                </div>
+        </div>
+
+       
+              
+    </header>
+    <div class="container-fluid middle" style="background-color:#FFFFFF;">
+        @RenderBody()
+    </div>
+
+    <footer class="container-fluid mb-0" style="background-color:#1F4E78;">
+
+        <div class="row">
+
+            <div class="col-sm-4">
+                <h3> ABvout Me</h3>
+                <p>I DON'T KNOW WHAT I'M DOING'</p>
+            </div>
+
+            <div class="col-sm-4">
+                <h3> Main menu</h3>
+                <ul>
+                    <li> <a href="/Guest/Home"> Home</a>    </li>
+                    <li> <a href="/Guest/Contact"> Contact</a>    </li>
+                    <li> <a href="/Guest/About"> About</a>    </li>
+                    <li> <a href="/Guest/Services"> Services</a>    </li>
+
+				
+                </ul>
+
+            </div>
+
+            <div class="col-sm-4">
+                <h3> Social ICONS</h3>
+            </div>
+
+
+
+
+
+         
+        </div>
+
+    </footer>
+
+    <script src="~/bootstrap/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

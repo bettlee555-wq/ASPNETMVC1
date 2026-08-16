@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    Layout = "~/Views/Shared/_LayoutMaster.cshtml";
+}
+
+<h1>Home</h1>
+
+<p>
+
+    This is my learning 
+    <div class="col-sm-8">
+        <ul class="nav flex-column">
+            <li class="nav-item d-flex align-items-center"> <a href="/Guest/Home" class="nav-link"> Home</a>  <span>This is Home</span>   </li>
+            <li class="nav-item d-flex align-items-center"> <a href="/Guest/Contact" class=" nav-link"> Contact</a>    </li>
+            <li class="nav-item d-flex align-items-center"> <a href="/Guest/About" class="nav-link"> About</a>    </li>
+            <li class="nav-item d-flex align-items-center"> <a href="/Guest/Services" class="nav-link"> Services</a>    </li>
+            <li class="nav-item d-flex align-items-center">
+                <a asp-controller="SICal"
+                   asp-action="Index"
+                   class="nav-item d-flex align-items-center">
+                    SI Calculator
+                   </a>
+                    <span> This is where i learnent MVC How to input and how controllers work </span>
+                
+            </li>
+
+            <li class="nav-item d-flex align-items-center">
+                <a asp-controller="CompoundInterest"
+                   asp-action="Index"
+                   class="nav-item d-flex align-items-center">
+                    Compound Interest
+                </a>
+                <span> This is where i learnent MVC How to input and how controllers work </span>
+
+            </li>
+
+
+            <li class="nav-item d-flex align-items-center">
+                <a href="/ActionResult/What" class="nav-link">
+                    Action Result
+                </a>
+            </li>
+
+            <li class="nav-item d-flex align-items-center">
+                <a asp-controller="Product"
+                   asp-action="Index"
+                   class="nav-item d-flex align-items-center">
+                    PRODUCTS
+                </a>
+                <span> Here I learnt most of the things like How Services and Repositoritory works. And connecting to Database and doing CRUD Operations </span>
+            </li>
+
+        </ul>
+</div>
+    </p>

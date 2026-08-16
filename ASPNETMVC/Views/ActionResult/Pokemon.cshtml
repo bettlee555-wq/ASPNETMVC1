@@ -1,0 +1,351 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"]</title>
+
+    <style>
+            body {
+                margin: 0;
+                padding: 0;
+                background-color: #e6e6e6;
+                font-family: Arial, Helvetica, sans-serif;
+                color: #222;
+            }
+
+            .container {
+                width: 900px;
+                margin: 20px auto;
+                background-color: white;
+                border: 2px solid #333;
+            }
+
+            /* Header */
+            .header {
+                background-color: #cc0000;
+                color: white;
+                padding: 20px;
+                border-bottom: 5px solid #ffcc00;
+            }
+
+                .header h1 {
+                    margin: 0;
+                    font-size: 32px;
+                }
+
+                .header p {
+                    margin: 8px 0 0 0;
+                    font-size: 15px;
+                }
+
+            /* Navigation */
+            .menu {
+                background-color: #333;
+                padding: 10px;
+            }
+
+                .menu a {
+                    color: white;
+                    text-decoration: none;
+                    font-weight: bold;
+                    margin-right: 25px;
+                }
+
+                    .menu a:hover {
+                        color: #ffcc00;
+                    }
+
+            /* Main */
+            .content {
+                padding: 20px;
+            }
+
+            .intro {
+                background-color: #fff7cc;
+                border: 1px solid #d6b600;
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+
+                .intro h2 {
+                    margin-top: 0;
+                    color: #cc0000;
+                }
+
+            h2 {
+                color: #cc0000;
+                border-bottom: 2px solid #cc0000;
+                padding-bottom: 5px;
+            }
+
+            /* Info table */
+            .info-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 25px;
+            }
+
+                .info-table th,
+                .info-table td {
+                    border: 1px solid #999;
+                    padding: 10px;
+                    text-align: left;
+                }
+
+                .info-table th {
+                    width: 200px;
+                    background-color: #eeeeee;
+                }
+
+            /* Characters */
+            .character-list {
+                display: flex;
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            .character {
+                width: 250px;
+                border: 1px solid #999;
+                background-color: #f7f7f7;
+                padding: 12px;
+            }
+
+                .character h3 {
+                    margin-top: 0;
+                    color: #cc0000;
+                }
+
+                .character p {
+                    line-height: 1.5;
+                }
+
+            /* Episodes */
+            .episodes {
+                width: 100%;
+                border-collapse: collapse;
+            }
+
+                .episodes th {
+                    background-color: #cc0000;
+                    color: white;
+                    padding: 10px;
+                }
+
+                .episodes td {
+                    border: 1px solid #aaa;
+                    padding: 9px;
+                }
+
+                .episodes tr:nth-child(even) {
+                    background-color: #f2f2f2;
+                }
+
+            /* Footer */
+            .footer {
+                background-color: #333;
+                color: white;
+                text-align: center;
+                padding: 15px;
+                font-size: 13px;
+            }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Pokémon - Season 1</h1>
+            <p>Indigo League | Kanto Region</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="menu">
+            <a href="#about">About</a>
+            <a href="#characters">Characters</a>
+            <a href="#episodes">Episodes</a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+
+            <!-- Introduction -->
+            <div class="intro" id="about">
+                <h2>Pokémon: Indigo League</h2>
+
+                <p>
+                    Pokémon Season 1 follows Ash Ketchum on his journey
+                    through the Kanto region. Ash dreams of becoming a
+                    Pokémon Master and begins his adventure with Pikachu.
+                </p>
+
+                <p>
+                    Along the way, Ash meets Misty and Brock, battles
+                    Gym Leaders, catches Pokémon, and eventually
+                    competes in the Indigo Plateau Conference.
+                </p>
+            </div>
+
+
+            <!-- Season Information -->
+            <h2>Season Information</h2>
+
+            <table class="info-table">
+                <tr>
+                    <th>Season</th>
+                    <td>Season 1</td>
+                </tr>
+
+                <tr>
+                    <th>Title</th>
+                    <td>Indigo League</td>
+                </tr>
+
+                <tr>
+                    <th>Region</th>
+                    <td>Kanto</td>
+                </tr>
+
+                <tr>
+                    <th>Main Character</th>
+                    <td>Ash Ketchum</td>
+                </tr>
+
+                <tr>
+                    <th>Partner Pokémon</th>
+                    <td>Pikachu</td>
+                </tr>
+
+                <tr>
+                    <th>Main Friends</th>
+                    <td>Misty and Brock</td>
+                </tr>
+
+                <tr>
+                    <th>Goal</th>
+                    <td>Become a Pokémon Master</td>
+                </tr>
+            </table>
+
+
+            <!-- Characters -->
+            <h2 id="characters">Main Characters</h2>
+
+            <div class="character-list">
+
+                <div class="character">
+                    <h3>Ash Ketchum</h3>
+
+                    <p>
+                        Ash is a young Pokémon Trainer from Pallet Town.
+                        He travels across Kanto collecting Gym Badges
+                        and training his Pokémon.
+                    </p>
+                </div>
+
+
+                <div class="character">
+                    <h3>Pikachu</h3>
+
+                    <p>
+                        Pikachu is Ash's first Pokémon and his closest
+                        companion. Their friendship grows throughout
+                        the journey.
+                    </p>
+                </div>
+
+
+                <div class="character">
+                    <h3>Misty</h3>
+
+                    <p>
+                        Misty is a Water-type Pokémon Trainer and one
+                        of Ash's first traveling companions.
+                    </p>
+                </div>
+
+
+                <div class="character">
+                    <h3>Brock</h3>
+
+                    <p>
+                        Brock is the former Pewter City Gym Leader.
+                        He joins Ash and Misty on their journey through
+                        the Kanto region.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Episodes -->
+            <h2 id="episodes">Popular Episodes</h2>
+
+            <table class="episodes">
+
+                <thead>
+                    <tr>
+                        <th>Episode</th>
+                        <th>Title</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>001</td>
+                        <td>Pokémon - I Choose You!</td>
+                    </tr>
+
+                    <tr>
+                        <td>002</td>
+                        <td>Pokémon Emergency!</td>
+                    </tr>
+
+                    <tr>
+                        <td>003</td>
+                        <td>Ash Catches a Pokémon</td>
+                    </tr>
+
+                    <tr>
+                        <td>004</td>
+                        <td>Challenge of the Samurai</td>
+                    </tr>
+
+                    <tr>
+                        <td>005</td>
+                        <td>Showdown in Pewter City</td>
+                    </tr>
+
+                    <tr>
+                        <td>006</td>
+                        <td>Clefairy and the Moon Stone</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+
+        <!-- Footer -->
+        <div class="footer">
+            Pokémon Season 1 - Indigo League
+            <br />
+            Fan-made webpage
+        </div>
+
+    </div>
+
+</body>
+</html>
